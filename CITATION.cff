@@ -6,7 +6,7 @@ version: 0.1.0
 date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/genomista/verifiable-dynamics"
-# After the Zenodo deposit: add   doi: "10.5281/zenodo.XXXXXXX"   (the version DOI).
+doi: "10.5281/zenodo.25616489"   
 authors:
   - family-names: "Swan"
     given-names: "Melanie"
