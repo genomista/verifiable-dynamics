@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vdp-protocol"
+version = "0.1.0"
+description = "Reference implementation of the Verifiable Dynamics Protocol (VDP)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Melanie Swan" },
+  { name = "Renato P. dos Santos" },
+  { name = "Takashi Kido" },
+]
+dependencies = []          # the library itself has no runtime dependencies
+
+[project.optional-dependencies]
+dev = ["numpy>=1.24", "pytest>=7", "cbor2>=5.4"]   # tests only; cbor2 cross-checks the wire encoder
+
+[tool.setuptools]
+packages = ["vdp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

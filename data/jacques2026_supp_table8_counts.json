@@ -1,0 +1,246 @@
+{
+ "schema": "vdp-atlas-v1",
+ "source": {
+  "citation": "Jacques, M. et al. 2026. Meta-analysis of DNA methylation aging signatures in 17 human tissues. Nature Aging 6: 1501-1515.",
+  "doi": "10.1038/s43587-026-01164-5",
+  "table": "Supplementary Table 8 (Supplementary Information, 'Transitions in CpG methylation states between younger and older individuals across tissues')",
+  "license": "Article: CC BY 4.0. The supplementary information is assumed to carry the same licence; confirm this before redistributing. Attribution is required.",
+  "retrieved": null,
+  "source_file_sha256": null,
+  "verification_status": "Transcribed by the book's authors. NOT machine-checked against the supplementary file. To close this: export the table to the long CSV format described in vdp/atlas.py, run vdp.compare_to_long_csv, then fill 'retrieved' and 'source_file_sha256'."
+ },
+ "definition": {
+  "rows": "younger cohort (<=30 years) methylation bin of a CpG",
+  "columns": "older cohort (>=60 years) methylation bin of the same CpG",
+  "bins": [
+   "low (<0.25)",
+   "intermediate (0.25-0.75)",
+   "high (>0.75)"
+  ],
+  "nature": "Cross-sectional pairing of per-CpG states between two age cohorts. These are not longitudinal transitions of individuals.",
+  "unconfirmed": "Whether the counts cover only age-associated DMPs or all profiled CpGs. Chapter 11 states 12,533 DMPs for adipose; confirm against the source."
+ },
+ "tissues": {
+  "Pancreas": [
+   [
+    207,
+    167,
+    0
+   ],
+   [
+    3,
+    143,
+    4
+   ],
+   [
+    0,
+    1,
+    9
+   ]
+  ],
+  "Retina": [
+   [
+    14,
+    2,
+    0
+   ],
+   [
+    1,
+    11,
+    4
+   ],
+   [
+    0,
+    0,
+    5
+   ]
+  ],
+  "Colon": [
+   [
+    13305,
+    7064,
+    0
+   ],
+   [
+    168,
+    17712,
+    860
+   ],
+   [
+    0,
+    466,
+    2238
+   ]
+  ],
+  "Heart": [
+   [
+    89,
+    7,
+    0
+   ],
+   [
+    0,
+    21,
+    3
+   ],
+   [
+    0,
+    0,
+    7
+   ]
+  ],
+  "Skin": [
+   [
+    21034,
+    7103,
+    1
+   ],
+   [
+    136,
+    22683,
+    2323
+   ],
+   [
+    0,
+    2849,
+    13627
+   ]
+  ],
+  "Lung": [
+   [
+    12929,
+    2833,
+    9
+   ],
+   [
+    963,
+    33690,
+    6349
+   ],
+   [
+    0,
+    4455,
+    24056
+   ]
+  ],
+  "Buccal": [
+   [
+    950,
+    210,
+    0
+   ],
+   [
+    54,
+    496,
+    34
+   ],
+   [
+    0,
+    7,
+    56
+   ]
+  ],
+  "Breast": [
+   [
+    1089,
+    61,
+    0
+   ],
+   [
+    16,
+    329,
+    47
+   ],
+   [
+    0,
+    19,
+    83
+   ]
+  ],
+  "Cervix": [
+   [
+    7374,
+    5489,
+    0
+   ],
+   [
+    92,
+    3788,
+    116
+   ],
+   [
+    0,
+    945,
+    1490
+   ]
+  ],
+  "Brain": [
+   [
+    57589,
+    1541,
+    0
+   ],
+   [
+    1976,
+    44937,
+    3072
+   ],
+   [
+    0,
+    5793,
+    67250
+   ]
+  ],
+  "Liver": [
+   [
+    36154,
+    4270,
+    0
+   ],
+   [
+    942,
+    42642,
+    1686
+   ],
+   [
+    0,
+    2994,
+    9459
+   ]
+  ],
+  "Adipose": [
+   [
+    7689,
+    434,
+    0
+   ],
+   [
+    67,
+    2893,
+    29
+   ],
+   [
+    0,
+    466,
+    955
+   ]
+  ],
+  "Kidney": [
+   [
+    296,
+    20,
+    0
+   ],
+   [
+    4,
+    38,
+    1
+   ],
+   [
+    0,
+    3,
+    2
+   ]
+  ]
+ }
+}

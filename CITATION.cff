@@ -1,0 +1,98 @@
+cff-version: 1.2.0
+title: "verifiable-dynamics: Reference Schema and Test Suite for the Verifiable Dynamics Protocol"
+message: "If you use this software, please cite both this software release and the accompanying monograph."
+type: software
+version: 0.1.0
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/genomista/verifiable-dynamics"
+# After the Zenodo deposit: add   doi: "10.5281/zenodo.XXXXXXX"   (the version DOI).
+authors:
+  - family-names: "Swan"
+    given-names: "Melanie"
+    affiliation: "University College London"
+    orcid: "https://orcid.org/0000-0001-7739-4923"
+  - family-names: "dos Santos"
+    given-names: "Renato P."
+    affiliation: "academicum.ai"
+    orcid: "https://orcid.org/0003-1427-9973"
+  - family-names: "Kido"
+    given-names: "Takashi"
+    affiliation: "Teikyo University"
+    orcid: "https://orcid.org/0000-0002-8881-373X"
+abstract: >-
+  Zero-runtime-dependency reference schema and automated test suite for the
+  Verifiable Dynamics Protocol (vdp-protocol), implementing hash-chained
+  Galois Capsules, compositional loss and provenance tracking, outward-rounded
+  rational serialization, deterministic CBOR/DSSE-style wire envelopes, symmetry
+  and gluing gates, exact rational three-bin coupling kernels, and a validated
+  loader for a 13-tissue methylation count table (transcribed from Jacques et al.
+  2026, Supplementary Table 8; not yet machine-checked against the source file).
+keywords:
+  - verifiable dynamics
+  - scientific provenance
+  - galois capsules
+  - compositional error bounds
+  - deterministic serialization
+  - exact rational arithmetic
+preferred-citation:
+  type: book
+  title: "Verifying AI-Driven Science: A Transport Framework for Auditable Discovery"
+  authors:
+    - family-names: "Swan"
+      given-names: "Melanie"
+      affiliation: "University College London"
+      orcid: "https://orcid.org/0000-0001-7739-4923"
+    - family-names: "dos Santos"
+      given-names: "Renato P."
+      affiliation: "academicum.ai"
+      orcid: "https://orcid.org/0003-1427-9973"
+    - family-names: "Kido"
+      given-names: "Takashi"
+      affiliation: "Teikyo University"
+      orcid: "https://orcid.org/0000-0002-8881-373X"
+  publisher:
+    name: "World Scientific"
+  status: in-preparation
+  year: 2026
+references:
+  # Source of data/jacques2026_supp_table8_counts.json (CC BY 4.0).
+  - type: article
+    title: "Meta-analysis of DNA methylation aging signatures in 17 human tissues"
+    journal: "Nature Aging"
+    volume: 6
+    start: 1501
+    end: 1515
+    year: 2026
+    doi: "10.1038/s43587-026-01164-5"
+    license: CC-BY-4.0
+    authors:
+      - {family-names: "Jacques", given-names: "Macsue"}
+      - {family-names: "Seale", given-names: "Kirsten"}
+      - {family-names: "Voisin", given-names: "Sarah"}
+      - {family-names: "Lysenko", given-names: "Anna"}
+      - {family-names: "Grolaux", given-names: "Robin"}
+      - {family-names: "Jones-Freeman", given-names: "Bernadette"}
+      - {family-names: "Lamon", given-names: "Severine"}
+      - {family-names: "Abeysooriya", given-names: "Mandhri"}
+      - {family-names: "Levinger", given-names: "Itamar"}
+      - {family-names: "Bauer", given-names: "Carlie"}
+      - {family-names: "Sharples", given-names: "Adam P."}
+      - {family-names: "Heikkinen", given-names: "Aino"}
+      - {family-names: "Sillanpää", given-names: "Elina"}
+      - {family-names: "Ollikainen", given-names: "Miina"}
+      - {family-names: "Smith", given-names: "Cassandra"}
+      - {family-names: "Broatch", given-names: "James R."}
+      - {family-names: "Zarekookandeh", given-names: "Navabeh"}
+      - {family-names: "Gillberg", given-names: "Linn"}
+      - {family-names: "Blom", given-names: "Ida"}
+      - {family-names: "Poganik", given-names: "Jesse R."}
+      - {family-names: "Moqri", given-names: "Mahdi"}
+      - {family-names: "Gladyshev", given-names: "Vadim N."}
+      - {family-names: "Taper", given-names: "Matthew"}
+      - {family-names: "Malecki", given-names: "Cassandra"}
+      - {family-names: "Lal", given-names: "Sean"}
+      - {family-names: "Saurat", given-names: "Nathalie"}
+      - {family-names: "Horvath", given-names: "Steve"}
+      - {family-names: "Teschendorff", given-names: "Andrew"}
+      - {family-names: "Eynon", given-names: "Nir"}
